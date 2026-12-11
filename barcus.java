@@ -1,6 +1,7 @@
 import java.util.Scanner;
 public class barcus {
     public static void main(String[] args) {
+        System.out.println("La secuelas es mejor la original");
         Scanner llegir = new Scanner(System.in);
         String[][] mx = {{" ","a","b","c","d","e"},{"1","*","*","*","*","*"},{"2","*","*","*","*","*"},{"3","*","*","*","*","*"},{"4","*","*","*","*","*"},{"5","*","*","*","*","*"}};
         int xVaixellAC = (int)(Math.random()*5+1);
